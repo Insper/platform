@@ -38,16 +38,26 @@ A stadium show goes on sale at 10:00. Two million fans, sixty thousand seats. Th
 </div>
 
 ``` diagram
-flowchart LR
-    U["fans<br/>(web, mobile)"] --> DNS["DNS"] --> CDN["CDN"] --> WAF["WAF"] --> GW["API gateway"]
+flowchart TB
+    U["fans<br/>(web, mobile)"] --> edge
+    subgraph edge["edge"]
+        direction LR
+        DNS["DNS"] --> CDN["CDN"] --> WAF["WAF"]
+    end
+    edge --> GW["API gateway"]
     GW --> AUTH["auth"]
-    GW --> CAT["catalog"] --> CACHE[("cache")]
-    CACHE --> SQL[("SQL")]
-    GW --> Q["waiting room<br/>(queue)"] --> INV["inventory<br/>(seat holds)"] --> SQL
-    INV --> ORD["order"] --> PAY["payment"] --> EXT["payment provider"]
-    ORD --> K["event stream"] --> NOTIF["notification"] --> MAIL["e-mail"]
-    K --> AN["analytics / DWH"]
+    GW --> CAT["catalog"]
+    GW --> Q["waiting room<br/>(queue)"]
     GW --> AI["assistant<br/>(LLM gateway, tools, RAG)"]
+    CAT --> CACHE[("cache")]
+    Q --> INV["inventory<br/>(seat holds)"]
+    CAT --> SQL[("SQL")]
+    INV --> SQL
+    INV --> ORD["order"]
+    ORD --> PAY["payment"] --> EXT["payment provider"]
+    ORD --> K["event stream"]
+    K --> NOTIF["notification"] --> MAIL["e-mail"]
+    K --> AN["analytics / DWH"]
 ```
 
 </div>

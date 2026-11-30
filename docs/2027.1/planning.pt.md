@@ -38,16 +38,26 @@ Um show no estádio abre as vendas às 10:00. Dois milhões de fãs, sessenta mi
 </div>
 
 ``` diagram
-flowchart LR
-    U["fãs<br/>(web, mobile)"] --> DNS["DNS"] --> CDN["CDN"] --> WAF["WAF"] --> GW["API gateway"]
+flowchart TB
+    U["fãs<br/>(web, mobile)"] --> edge
+    subgraph edge["borda"]
+        direction LR
+        DNS["DNS"] --> CDN["CDN"] --> WAF["WAF"]
+    end
+    edge --> GW["API gateway"]
     GW --> AUTH["auth"]
-    GW --> CAT["catalog"] --> CACHE[("cache")]
-    CACHE --> SQL[("SQL")]
-    GW --> Q["sala de espera<br/>(fila)"] --> INV["inventory<br/>(reservas de lugar)"] --> SQL
-    INV --> ORD["order"] --> PAY["payment"] --> EXT["provedor de pagamento"]
-    ORD --> K["stream de eventos"] --> NOTIF["notification"] --> MAIL["e-mail"]
-    K --> AN["analytics / DWH"]
+    GW --> CAT["catalog"]
+    GW --> Q["sala de espera<br/>(fila)"]
     GW --> AI["assistente<br/>(gateway de LLM, ferramentas, RAG)"]
+    CAT --> CACHE[("cache")]
+    Q --> INV["inventory<br/>(reservas de lugar)"]
+    CAT --> SQL[("SQL")]
+    INV --> SQL
+    INV --> ORD["order"]
+    ORD --> PAY["payment"] --> EXT["provedor de pagamento"]
+    ORD --> K["stream de eventos"]
+    K --> NOTIF["notification"] --> MAIL["e-mail"]
+    K --> AN["analytics / DWH"]
 ```
 
 </div>
