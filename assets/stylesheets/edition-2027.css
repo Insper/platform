@@ -1,0 +1,547 @@
+/*
+ * The look of the 2027.1 edition (System Architecture), on top of the site theme.
+ * Only pages under /2027.1/ get it: edition.js sets <html data-edition="2027.1">.
+ *
+ * The course is the story of BoxOffice, a ticket box office with a flash sale at 10:00,
+ * so the planning page draws each chapter as a ticket stub (number, perforation, problem)
+ * and the display type is a condensed grotesque, like stadium signage. Color has a
+ * meaning and nothing else: signal (the number that opens a problem), class, lab, exam.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap");
+
+:root[data-edition="2027.1"] [data-md-color-scheme] {
+  /* on the element that holds the scheme, so the theme variables resolve per scheme */
+  --ed-display: "Barlow Condensed", var(--md-text-font-family), sans-serif;
+  --ed-ink: var(--md-default-fg-color);
+  --ed-muted: var(--md-default-fg-color--light);
+  --ed-rule: var(--md-default-fg-color--lightest);
+  --ed-paper: var(--md-default-bg-color);
+  --ed-surface: color-mix(in srgb, var(--md-default-fg-color) 3.5%, var(--md-default-bg-color));
+  --ed-signal: #a14b05;
+  --ed-class: var(--md-typeset-a-color);
+  --ed-lab: #0b7a6e;
+  --ed-exam: #b4233c;
+}
+
+:root[data-edition="2027.1"] [data-md-color-scheme="slate"] {
+  --ed-surface: color-mix(in srgb, var(--md-default-fg-color) 5%, var(--md-default-bg-color));
+  --ed-signal: #f2a93b;
+  --ed-lab: #3cc8b4;
+  --ed-exam: #f2788b;
+}
+
+/* ---------------------------------------------------------------- page frame */
+
+/* a wider page: two sidebars around 61rem leave the text a narrow strip */
+[data-edition="2027.1"] .md-grid {
+  max-width: 70rem;
+}
+
+[data-edition="2027.1"] .md-typeset h1 {
+  margin-bottom: .9em;
+  font-family: var(--ed-display);
+  font-size: 2.5em;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: 0;
+}
+
+/* lines of reading length, also where the page is wide (planning hides the toc) */
+[data-edition="2027.1"] .md-typeset > :is(p, ul, ol) {
+  max-width: 46rem;
+}
+
+[data-edition="2027.1"] .md-typeset h2 {
+  font-family: var(--ed-display);
+  font-size: 1.75em;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+[data-edition="2027.1"] .md-typeset h3 {
+  font-weight: 650;
+}
+
+/* tables: no box around them, a firm rule under the header, hairlines between rows */
+[data-edition="2027.1"] .md-typeset table:not([class]) {
+  border: 0;
+  border-radius: 0;
+  font-size: .66rem;
+}
+
+[data-edition="2027.1"] .md-typeset table:not([class]) th {
+  min-width: 0;
+  padding: .55em .9em;
+  font-weight: 650;
+  color: var(--ed-muted);
+  border-bottom: .1rem solid var(--ed-rule);
+}
+
+[data-edition="2027.1"] .md-typeset table:not([class]) td {
+  padding: .6em .9em;
+}
+
+[data-edition="2027.1"] .md-typeset table:not([class]) th:first-child,
+[data-edition="2027.1"] .md-typeset table:not([class]) td:first-child {
+  padding-left: .2em;
+}
+
+/* admonitions: a colored rule at the left on the page's own paper, instead of a tinted
+   block; the boxes that extra.css draws on purpose (objectives, takeaways) keep theirs */
+[data-edition="2027.1"] .md-typeset :is(.admonition, details) {
+  --ed-adm: #448aff;
+}
+
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):not(.objectives):not(.takeaways) {
+  background-color: var(--ed-surface);
+  border-left: .2rem solid var(--ed-adm);
+  border-radius: 0 .4rem .4rem 0;
+  font-size: .68rem;
+}
+
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):not(.objectives):not(.takeaways) > :is(.admonition-title, summary) {
+  color: var(--ed-adm);
+}
+
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.abstract, .summary, .tldr) { --ed-adm: #0091d5; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.info, .todo) { --ed-adm: #0097b2; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.tip, .hint, .important) { --ed-adm: #00a38c; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.success, .check, .done) { --ed-adm: #2e9b4f; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.question, .help, .faq) { --ed-adm: #5f9e1a; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.warning, .caution, .attention) { --ed-adm: #d97a00; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.failure, .fail, .missing) { --ed-adm: #e5484d; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.danger, .error) { --ed-adm: #e5484d; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.bug) { --ed-adm: #d6336c; }
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.example) { --ed-adm: #7c5cff; }
+/* "The story so far" is a quote: it carries the signal color of the story */
+[data-edition="2027.1"] .md-typeset :is(.admonition, details):is(.quote, .cite) { --ed-adm: var(--ed-signal); }
+
+/* ---------------------------------------------------------------- planning: lead */
+
+[data-edition="2027.1"] .md-typeset .ed-lead {
+  max-width: 40rem;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+/* text beside a diagram (planning: BoxOffice) */
+.md-typeset .ed-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 1rem 2.4rem;
+  align-items: start;
+}
+
+.md-typeset .ed-split > :first-child {
+  position: sticky;
+  top: 4.5rem;
+}
+
+@media screen and (max-width: 59.9375em) {
+  .md-typeset .ed-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-typeset .ed-split > :first-child {
+    position: static;
+  }
+}
+
+/* ---------------------------------------------------------------- planning: the story */
+
+.md-typeset .story-spine {
+  margin: 1.6rem 0 2rem;
+}
+
+/* part of the course: Foundations, Building blocks… with its weeks */
+.md-typeset .story-spine h3.spine-part {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  margin: 2.2rem 0 .8rem;
+  font-family: var(--ed-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+.md-typeset .story-spine h3.spine-part:first-child {
+  margin-top: 0;
+}
+
+.md-typeset .spine-part .spine-weeks {
+  font-family: var(--md-text-font-family);
+  font-size: .62rem;
+  font-weight: 500;
+  color: var(--ed-muted);
+}
+
+/* one chapter = one ticket: the stub with the number, a perforation, the body */
+.md-typeset .chapter {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.4rem minmax(0, 1fr);
+  background: var(--ed-surface);
+  border: .05rem solid var(--ed-rule);
+  border-radius: .5rem;
+  overflow: hidden;
+}
+
+.md-typeset .chapter-stub {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding-top: .85rem;
+  border-right: .1rem dashed var(--ed-rule);
+}
+
+/* the two notches at the ends of the perforation */
+.md-typeset .chapter-stub::before,
+.md-typeset .chapter-stub::after {
+  content: "";
+  position: absolute;
+  right: -.45rem;
+  width: .8rem;
+  height: .8rem;
+  background: var(--ed-paper);
+  border: .05rem solid var(--ed-rule);
+  border-radius: 50%;
+}
+
+.md-typeset .chapter-stub::before { top: -.45rem; }
+.md-typeset .chapter-stub::after { bottom: -.45rem; }
+
+.md-typeset .chapter-no {
+  font-family: var(--ed-display);
+  font-size: 2.3rem;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--ed-ink);
+}
+
+.md-typeset .chapter-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, 16rem);
+  gap: .35rem 1.8rem;
+  padding: .8rem 1.1rem 1rem 1.2rem;
+}
+
+.md-typeset .chapter-main > .chapter-title {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-family: var(--ed-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.md-typeset .chapter-main > .chapter-problem {
+  margin: 0;
+  max-width: 34rem;
+  font-size: .7rem;
+  line-height: 1.6;
+}
+
+/* the number that opens the problem */
+.md-typeset .chapter-problem strong {
+  color: var(--ed-signal);
+}
+
+.md-typeset .chapter-refs {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: .3rem .7rem;
+  margin: .1rem 0 0;
+  font-size: .6rem;
+  line-height: 1.45;
+}
+
+.md-typeset .chapter-refs dt {
+  color: var(--ed-muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.md-typeset .chapter-refs dd {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .chapter-refs code {
+  font-size: .92em;
+}
+
+/* the hand-off between two chapters: the problem one leaves for the next */
+.md-typeset .chapter-handoff {
+  position: relative;
+  margin: 0 0 0 2.2rem;
+  padding: .55rem 0 .55rem 1.5rem;
+  border-left: .1rem solid var(--ed-signal);
+  font-size: .62rem;
+  line-height: 1.45;
+  color: var(--ed-muted);
+}
+
+.md-typeset .chapter-handoff::before {
+  content: "";
+  position: absolute;
+  left: -.25rem;
+  top: 50%;
+  width: .4rem;
+  height: .4rem;
+  margin-top: -.2rem;
+  background: var(--ed-signal);
+  border-radius: 50%;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .chapter {
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+  }
+
+  .md-typeset .chapter-no {
+    font-size: 1.8rem;
+  }
+
+  .md-typeset .chapter-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-typeset .chapter-handoff {
+    margin-left: 1.6rem;
+  }
+}
+
+/* ---------------------------------------------------------------- planning: the semester */
+
+/* twenty weeks in one bar, each part as wide as its weeks */
+.md-typeset ol.semester {
+  display: flex;
+  gap: .15rem;
+  margin: 1.2rem 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset ol.semester > li {
+  flex: var(--w) 1 0;
+  min-width: 0;
+  margin: 0;
+  padding: .5rem .6rem .55rem;
+  background: var(--ed-surface);
+  border: .05rem solid var(--ed-rule);
+  border-radius: .3rem;
+}
+
+.md-typeset ol.semester > li.exam {
+  flex: 0 0 auto;
+  background: color-mix(in srgb, var(--ed-exam) 10%, var(--ed-paper));
+  border-color: color-mix(in srgb, var(--ed-exam) 45%, var(--ed-paper));
+}
+
+.md-typeset .semester .seg-name {
+  display: block;
+  overflow: hidden;
+  font-family: var(--ed-display);
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.md-typeset .semester .seg-weeks {
+  display: block;
+  font-size: .56rem;
+  color: var(--ed-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .semester .exam .seg-name {
+  color: var(--ed-exam);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset ol.semester {
+    flex-wrap: wrap;
+  }
+
+  .md-typeset ol.semester > li {
+    flex: 1 1 40%;
+  }
+}
+
+/* ---------------------------------------------------------------- planning: week by week */
+
+.md-typeset .week-board table:not([class]) {
+  font-size: .64rem;
+}
+
+.md-typeset .week-board td {
+  vertical-align: baseline;
+}
+
+/* the week number, as on a scoreboard */
+.md-typeset .week-board td:first-child {
+  width: 2.6rem;
+  font-family: var(--ed-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--ed-muted);
+}
+
+/* a class and a lab look different at a glance */
+.md-typeset .week-board td:is(:nth-child(2), :nth-child(3)) a {
+  display: inline-block;
+  padding: .15em .55em;
+  border-radius: .3rem;
+  text-decoration: none;
+  font-weight: 550;
+  line-height: 1.35;
+}
+
+.md-typeset .week-board td:is(:nth-child(2), :nth-child(3)) a[href*="classes/"] {
+  color: var(--ed-class);
+  background: color-mix(in srgb, var(--ed-class) 11%, transparent);
+}
+
+.md-typeset .week-board td:is(:nth-child(2), :nth-child(3)) a[href*="hands-on/"] {
+  color: var(--ed-lab);
+  background: color-mix(in srgb, var(--ed-lab) 13%, transparent);
+}
+
+.md-typeset .week-board td:is(:nth-child(2), :nth-child(3)) a:not([href*="classes/"]):not([href*="hands-on/"]) {
+  color: var(--ed-ink);
+  background: color-mix(in srgb, var(--ed-ink) 8%, transparent);
+}
+
+.md-typeset .week-board td:is(:nth-child(2), :nth-child(3)) a:hover {
+  text-decoration: underline;
+}
+
+/* exam weeks */
+.md-typeset .week-board td > strong:only-child {
+  display: inline-block;
+  padding: .15em .55em;
+  color: var(--ed-exam);
+  background: color-mix(in srgb, var(--ed-exam) 11%, transparent);
+  border-radius: .3rem;
+}
+
+.md-typeset .week-board td:last-child {
+  color: var(--ed-muted);
+}
+
+.md-typeset .week-board td:last-child strong {
+  color: var(--ed-exam);
+}
+
+/* where a part of the course begins (weeks 4, 10, 11, 14, 16 and 20) */
+.md-typeset .week-board tbody tr:is(:nth-child(4), :nth-child(10), :nth-child(11),
+    :nth-child(14), :nth-child(16), :nth-child(20)) td {
+  border-top: .1rem solid var(--ed-rule);
+}
+
+.md-typeset .week-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  margin: 0 0 .4rem;
+  font-size: .6rem;
+  color: var(--ed-muted);
+}
+
+.md-typeset .week-legend span::before {
+  content: "";
+  display: inline-block;
+  width: .65rem;
+  height: .65rem;
+  margin-right: .35rem;
+  vertical-align: -.05rem;
+  border-radius: .15rem;
+}
+
+.md-typeset .week-legend .lg-class::before { background: color-mix(in srgb, var(--ed-class) 35%, transparent); }
+.md-typeset .week-legend .lg-lab::before { background: color-mix(in srgb, var(--ed-lab) 40%, transparent); }
+.md-typeset .week-legend .lg-other::before { background: color-mix(in srgb, var(--ed-ink) 22%, transparent); }
+.md-typeset .week-legend .lg-exam::before { background: color-mix(in srgb, var(--ed-exam) 40%, transparent); }
+
+/* ---------------------------------------------------------------- planning: a week, in steps */
+
+.md-typeset .week-flow > ol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.md-typeset .week-flow > ol > li {
+  margin: 0;
+  padding-top: .5rem;
+  font-size: .66rem;
+  line-height: 1.55;
+  border-top: .15rem solid var(--ed-rule);
+  counter-increment: step;
+}
+
+.md-typeset .week-flow > ol > li::before {
+  content: counter(step);
+  display: block;
+  margin-bottom: .2rem;
+  font-family: var(--ed-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ed-muted);
+}
+
+.md-typeset .week-flow > ol > li:nth-child(4) {
+  border-top-color: var(--ed-lab);
+}
+
+@media screen and (max-width: 59.9375em) {
+  .md-typeset .week-flow > ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------------------------------------------------------------- planning: BoxOffice in numbers */
+
+.md-typeset .ed-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.4rem;
+  margin: 1.6rem 0 0;
+  padding-top: 1rem;
+  border-top: .1rem dashed var(--ed-rule);
+}
+
+.md-typeset .ed-facts dt {
+  font-family: var(--ed-display);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--ed-signal);
+}
+
+.md-typeset .ed-facts dd {
+  margin: .2rem 0 0;
+  font-size: .62rem;
+  color: var(--ed-muted);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .ed-facts dt {
+    font-size: 1.45rem;
+  }
+}
