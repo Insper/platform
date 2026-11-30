@@ -111,7 +111,8 @@
 .md-typeset .csim-note.csim-warn { background: color-mix(in srgb, var(--c-warn) 12%, var(--c-bg)); }
 
 /* live chart */
-.md-typeset .csim-fig { margin: .3rem 0 0; }
+/* Material gives a figure the width of its content: the chart takes the whole line */
+.md-typeset .csim-fig { margin: .3rem 0 0; display: block; width: 100%; }
 .md-typeset .csim-fig figcaption { font-weight: 600; text-align: left; margin: 0 0 .1rem; font-size: .64rem; }
 .md-typeset .csim-chart { width: 100%; height: auto; display: block; }
 .md-typeset .csim-chart .csim-grid line { stroke: var(--c-line); stroke-width: 1; }
@@ -180,6 +181,14 @@
 
 @media (max-width: 600px) {
   .md-typeset .csim-cols > * { flex-basis: 100%; }
+  /* on a phone the controls wrap instead of pushing the page sideways */
+  .md-typeset .csim-ctl { flex-wrap: wrap; max-width: 100%; }
+  .md-typeset .csim-lbl { white-space: normal; }
+  .md-typeset .csim-seg { flex-wrap: wrap; max-width: 100%; }
+  .md-typeset .csim-slider { width: 100%; }
+  .md-typeset .csim-slider input[type="range"] { flex: 1 1 6rem; width: auto; min-width: 5rem; }
+  .md-typeset .csim-bar { flex-wrap: wrap; }
+  .md-typeset .csim table { display: block; max-width: 100%; overflow-x: auto; }
 }
 
 /* categorical colors (one per node or partition), built from the theme's colors */

@@ -23,17 +23,18 @@ ms = np.concatenate([fast, slow])
 
 marks = [("p50", np.percentile(ms, 50), "#10b981", "right"),
          ("mean", ms.mean(), "#a855f7", "left"),
-         ("p99", np.percentile(ms, 99), "#f59e0b", "left"),
+         ("p99", np.percentile(ms, 99), "#f59e0b", "right"),
          ("p99.9", np.percentile(ms, 99.9), "#ef4444", "left")]
 
-fig, ax = plt.subplots(figsize=(8, 4.2))
+fig, ax = plt.subplots(figsize=(10, 4.2))
 ax.hist(ms, bins=np.logspace(np.log10(10), np.log10(5000), 120), color="#3b82f6", alpha=0.7)
 ax.set_xscale("log")
 ax.set_yscale("log")
+ax.set_ylim(top=10 ** 6)                                          # a band above the bars for the labels
 for i, (name, value, color, side) in enumerate(marks):
     ax.axvline(value, color=color, lw=2)
     x = value * (0.94 if side == "right" else 1.06)
-    ax.text(x, 10 ** (3.9 - 0.5 * i), f"{name} = {value:.0f} ms", color=color,
+    ax.text(x, 10 ** (5.6 - 0.45 * i), f"{name} = {value:.0f} ms", color=color,
             fontweight="bold", ha=side)
 ax.set_xlabel("ms (log)")
 ax.set_ylabel("requests (log)")

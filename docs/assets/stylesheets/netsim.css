@@ -115,3 +115,8 @@
 .md-typeset .ns-btn { border-radius: .2rem; min-width: 1.8rem; font-size: .8rem; }
 .md-typeset .ns-count { margin-left: auto; color: var(--md-default-fg-color--light); }
 
+/* on a phone the controls wrap instead of pushing the page sideways */
+@media (max-width: 600px) {
+  .md-typeset .ns-label { flex-wrap: wrap; max-width: 100%; }
+  .md-typeset .netsim select, .md-typeset .netsim input[type="text"] { max-width: 100%; }
+}

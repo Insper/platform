@@ -203,6 +203,19 @@
     };
     wrap.reset = function () { data.forEach(function (d) { d.length = 0; }); draw(); };
     draw();
+    /* the drawing space follows the width on the page, so a chart across the whole simulator
+       is wide and low with text at its usual size (a fixed 320-unit space stretched to 900 px
+       made the axis text three times larger than the rest of the simulator) */
+    if (window.ResizeObserver) {
+      new ResizeObserver(function () {
+        var px = svg.getBoundingClientRect().width;
+        var w = Math.max(320, Math.round(px / 1.25));
+        if (!px || w === W) return;
+        W = w;
+        svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+        draw();
+      }).observe(svg);
+    }
     return wrap;
   }
   function niceCeil(m) {
@@ -333,6 +346,16 @@
       root.tabIndex = 0;
       try {
         mounted.push({ root: root, api: mount(root) || {} });
+        /* the player bar closes the frame (negative margins, rounded bottom corners): a module
+           that adds tiles or a log after it would leave them hanging below the frame */
+        var bar = root.querySelector(":scope > .csim-bar");
+        if (bar && bar !== root.lastElementChild) root.appendChild(bar);
+        /* a drawing in a small coordinate space (viewBox 400 wide) stretched across the whole
+           simulator blows its text up two or three times: at most 1.5 times its own size */
+        root.querySelectorAll(".csim-stage > svg, :scope > svg").forEach(function (sv) {
+          var vb = (sv.getAttribute("viewBox") || "").split(/[\s,]+/);
+          if (vb.length === 4 && +vb[2] > 0) { sv.style.maxWidth = Math.round(+vb[2] * 1.5) + "px"; sv.style.marginLeft = sv.style.marginRight = "auto"; }
+        });
       } catch (err) {
         console.warn("csim:", root.getAttribute("data-sim"), err);
       }

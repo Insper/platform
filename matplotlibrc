@@ -1,3 +1,18 @@
 # Non-interactive backend: Zensical renders pages on worker threads,
 # where GUI backends (e.g. macOS) cannot create figures.
 backend: Agg
+
+# The figures sit on the page's own background, light or dark: transparent backgrounds and
+# grey text, axes and ticks, readable on both (black vanished on the dark theme). A figure
+# that sets its own colors keeps them.
+figure.facecolor: none
+axes.facecolor: none
+savefig.transparent: True
+text.color: 808080
+axes.labelcolor: 808080
+axes.edgecolor: 808080
+xtick.color: 808080
+ytick.color: 808080
+legend.labelcolor: 808080
+legend.facecolor: none
+legend.edgecolor: 808080

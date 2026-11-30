@@ -573,3 +573,17 @@ html[lang^="pt"] .md-typeset h2#roadmap + ol > li > strong:first-child::after {
   padding: .3em .6em;
   line-height: 1.4;
 }
+
+/* A long file name in a code block's title (services/catalog/src/main/java/...) breaks
+   instead of making the block, and the page, wider than a phone screen */
+.md-typeset .highlight span.filename,
+.md-typeset .highlighttable th.filename {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* MathJax's hidden copy for screen readers is absolutely positioned and can be wider than
+   the screen: it stays readable, but no longer widens the page */
+.md-typeset mjx-container mjx-assistive-mml {
+    max-width: 100% !important;
+}

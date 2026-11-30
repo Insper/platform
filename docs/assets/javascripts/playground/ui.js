@@ -27,7 +27,7 @@
   var STR = {
     en: {
       scenario: "Scenario", grpGeneral: "Building blocks", grpBoxoffice: "BoxOffice (classes and labs)", grpCase: "Case studies", profile: "Load profile", target: "Target RPS", read: "Read %", seed: "Seed", newSeed: "New random seed",
-      chaos: "Chaos", play: "Run (space)", pause: "Pause (space)", step: "Advance 1 s", reset: "Restart the run", speed: "Speed",
+      chaos: "Chaos", idle: "Press ▶ to run the load test", play: "Run (space)", pause: "Pause (space)", step: "Advance 1 s", reset: "Restart the run", speed: "Speed",
       exportJson: "Export the design (JSON)", importJson: "Import a design (JSON)", share: "Copy a share link", mermaid: "Copy as Mermaid flowchart",
       fullscreen: "Full screen", inject: "Inject an event", god: "God mode: show what is not measured", help: "Keyboard shortcuts (?)",
       openFull: "Open in the playground", fit: "Fit to screen", zoomIn: "Zoom in", zoomOut: "Zoom out", undo: "Undo (Ctrl+Z)", redo: "Redo (Shift+Ctrl+Z)",
@@ -62,7 +62,7 @@
     },
     pt: {
       scenario: "Cenário", grpGeneral: "Blocos de construção", grpBoxoffice: "BoxOffice (aulas e labs)", grpCase: "Estudos de caso", profile: "Perfil de carga", target: "RPS-alvo", read: "% leituras", seed: "Semente", newSeed: "Nova semente aleatória",
-      chaos: "Caos", play: "Executar (espaço)", pause: "Pausar (espaço)", step: "Avançar 1 s", reset: "Recomeçar a execução", speed: "Velocidade",
+      chaos: "Caos", idle: "Aperte ▶ para rodar o teste de carga", play: "Executar (espaço)", pause: "Pausar (espaço)", step: "Avançar 1 s", reset: "Recomeçar a execução", speed: "Velocidade",
       exportJson: "Exportar o projeto (JSON)", importJson: "Importar um projeto (JSON)", share: "Copiar link de compartilhamento", mermaid: "Copiar como fluxograma Mermaid",
       fullscreen: "Tela cheia", inject: "Injetar um evento", god: "Modo deus: mostra o que não é medido", help: "Atalhos de teclado (?)",
       openFull: "Abrir no playground", fit: "Enquadrar", zoomIn: "Aproximar", zoomOut: "Afastar", undo: "Desfazer (Ctrl+Z)", redo: "Refazer (Shift+Ctrl+Z)",
@@ -729,7 +729,18 @@
     var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     d.nodes.forEach(function (n) { x0 = Math.min(x0, n.x - W / 2); y0 = Math.min(y0, n.y - H / 2); x1 = Math.max(x1, n.x + W / 2 + 10); y1 = Math.max(y1, n.y + H / 2); });
     d.frames.forEach(function (f) { x0 = Math.min(x0, f.x); y0 = Math.min(y0, f.y); x1 = Math.max(x1, f.x + f.w); y1 = Math.max(y1, f.y + f.h); });
-    var pad = 30, k = clamp(Math.min((w - 2 * pad) / (x1 - x0), (h - 2 * pad) / (y1 - y0)), 0.3, 1.25);
+    var pad = 30;
+    /* compact embed: the canvas is only as tall as the design needs at the zoom its width allows
+       (one row of nodes does not get a 500 px frame), between 340 px and the height asked for (the goal chips on top and the zoom buttons at the bottom left keep their room);
+       the ResizeObserver refits once at the new height and lands on the same value */
+    var big = this.root.classList.contains("is-max") || document.fullscreenElement === this.root;
+    if (!this.full && big) this.root.style.setProperty("--sdp-h", this.height + "px");
+    else if (!this.full) {
+      var kw = clamp((w - 2 * pad) / (x1 - x0), 0.3, 1.25);
+      var need = Math.round(clamp((y1 - y0) * kw + 2 * pad + 190, 340, this.height));
+      if (Math.abs(need - h) > 4) { this.root.style.setProperty("--sdp-h", need + "px"); h = need; }
+    }
+    var k = clamp(Math.min((w - 2 * pad) / (x1 - x0), (h - 2 * pad) / (y1 - y0)), 0.3, 1.25);
     this.view = { k: k, x: (w - (x1 - x0) * k) / 2 - x0 * k, y: (h - (y1 - y0) * k) / 2 - y0 * k };
     this.applyView();
   };
@@ -996,6 +1007,13 @@
       });
       g.textAlign = "center";
       for (var s = 0; s <= dur; s += dur > 400 ? 120 : dur > 100 ? 60 : 10) g.fillText(s + "s", X(s), h - 3);
+      /* before the first run the chart is empty: say how to fill it */
+      if (!(sim.t > 0)) {
+        g.fillStyle = col.light; g.textAlign = "center";
+        g.font = "11px " + getComputedStyle(self.root).fontFamily;
+        g.fillText(t("idle"), L + pw / 2, T + ph / 2 + 4);
+        return;
+      }
       /* steady window of the goals */
       g.fillStyle = col.grid; g.globalAlpha = 0.25;
       g.fillRect(X(sim.window[0]), T, X(sim.window[1]) - X(sim.window[0]), ph);

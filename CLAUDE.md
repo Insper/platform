@@ -30,7 +30,7 @@ uv run zensical-i18n serve --lang pt  # Preview Portuguese
 
 Zensical has no `gh-deploy`: CI builds `site/` and publishes it to the `gh-pages` branch. Unsupported MkDocs plugins are ignored silently, so check the generated HTML when adding a plugin.
 
-`matplotlibrc` (project root) forces the `Agg` backend: Zensical renders pages on worker threads, where `markdown-exec` plots fail with GUI backends.
+`matplotlibrc` (project root) forces the `Agg` backend: Zensical renders pages on worker threads, where `markdown-exec` plots fail with GUI backends. It also makes figures transparent with grey text, axes and legend, so they read on the light and the dark theme (default black text vanished on dark); do not set black text in a figure.
 
 ## Architecture
 

@@ -258,8 +258,8 @@
     }
 
     var NODES = [
-      { id: "m", x: 6, y: 52, w: 92, en: "metrics", pt: "métricas", sub: "snapshot / Prometheus" },
-      { id: "p", x: 122, y: 52, w: 104, en: "policy in code", pt: "política em código", sub: "4 rules" },
+      { id: "m", x: 2, y: 52, w: 116, en: "metrics", pt: "métricas", sub: "snapshot / Prometheus" },
+      { id: "p", x: 134, y: 52, w: 100, en: "policy in code", pt: "política em código", sub: "4 rules" },
       { id: "v", x: 250, y: 52, w: 92, en: "verdict", pt: "veredito", sub: "" },
       { id: "l", x: 366, y: 8, w: 104, en: "model explains", pt: "modelo explica", sub: "" },
       { id: "q", x: 494, y: 8, w: 140, en: "same verdict?", pt: "mesmo veredito?", sub: "" },

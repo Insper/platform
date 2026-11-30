@@ -147,7 +147,7 @@ Save the script as `load/exchange.js`. It logs in once, asks five currency pairs
 --8<-- "docs/2027.1/exercises/exchange/code/load/exchange.js"
 ```
 
-The pairs use four currencies besides BRL (USD, EUR, GBP, JPY), so a run of $T$ seconds should call PTAX about $4 \times \lceil T / \text{CACHE\_SECONDS} \rceil$ times (the `miss` count can be a little lower: one request may refresh both of its currencies). Write the prediction down, then measure, from the repository root:
+The pairs use four currencies besides BRL (USD, EUR, GBP, JPY), so a run of $T$ seconds should call PTAX about $4 \times \lceil T / \mathtt{CACHE\_SECONDS} \rceil$ times (the `miss` count can be a little lower: one request may refresh both of its currencies). Write the prediction down, then measure, from the repository root:
 
 ``` { .bash .copy }
 docker compose restart exchange                     # start from an empty cache

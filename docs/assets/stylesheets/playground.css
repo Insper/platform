@@ -427,8 +427,11 @@
 .sdp.is-max { position: fixed; inset: 0; z-index: 100; }
 .sdp:fullscreen .sdp-body, .sdp.is-max .sdp-body { flex: 1; height: auto; min-height: 24rem; }
 
-/* ─── Narrow containers: stack the panels ─── */
-@container (max-width: 900px) {
+/* ─── Narrow containers: stack the panels ───
+   In a page column (about 900 px next to the two sidebars) the palette and the inspector
+   side by side leave the canvas a third of the width and the fit shrinks the nodes until
+   they cannot be read: the inspector goes below the canvas there. */
+@container (max-width: 1100px) {
   .sdp--full .sdp-body { grid-template-columns: 9.5rem minmax(0, 1fr); grid-template-rows: var(--sdp-h) auto; height: auto; }
   .sdp--full .sdp-inspector { grid-column: 1 / -1; border-left: none; border-top: .05rem solid var(--sdp-line); max-height: 24rem; }
   .sdp-charts { grid-template-columns: 1fr 1fr; }

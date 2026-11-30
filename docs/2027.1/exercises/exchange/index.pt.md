@@ -147,7 +147,7 @@ Salve o script como `load/exchange.js`. Ele faz login uma vez, pede cinco pares 
 --8<-- "docs/2027.1/exercises/exchange/code/load/exchange.js"
 ```
 
-Os pares usam quatro moedas além do BRL (USD, EUR, GBP, JPY), então uma execução de $T$ segundos deve chamar a PTAX cerca de $4 \times \lceil T / \text{CACHE\_SECONDS} \rceil$ vezes (a contagem de `miss` pode ser um pouco menor: uma requisição pode atualizar as suas duas moedas). Anote a previsão e então meça, na raiz do repositório:
+Os pares usam quatro moedas além do BRL (USD, EUR, GBP, JPY), então uma execução de $T$ segundos deve chamar a PTAX cerca de $4 \times \lceil T / \mathtt{CACHE\_SECONDS} \rceil$ vezes (a contagem de `miss` pode ser um pouco menor: uma requisição pode atualizar as suas duas moedas). Anote a previsão e então meça, na raiz do repositório:
 
 ``` { .bash .copy }
 docker compose restart exchange                     # start from an empty cache

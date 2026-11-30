@@ -219,23 +219,23 @@ stages = [
 ]
 palette = ["#4C72B0", "#DD8452", "#55A868", "#C44E52"]
 
-fig, axes = plt.subplots(1, 3, figsize=(12, 4))
+fig, axes = plt.subplots(1, 3, figsize=(10, 3.8))
 for ax, (title, boxes) in zip(axes, stages):
     ax.set_xlim(0, 10)
     ax.set_ylim(0, 10)
     ax.axis("off")
-    ax.set_title(title, fontsize=10, fontweight="bold")
+    ax.set_title(title, fontsize=11, fontweight="bold", color="gray")
     for i, ((x1, y1), _, _) in enumerate(boxes):
         for (x2, y2), _, _ in boxes[i + 1:]:
             ax.plot([x1, x2], [y1, y2], "--", color="#999", linewidth=1.2, zorder=1)
     for (x, y), label, team in boxes:
         w, h = (6, 5) if len(boxes) == 1 else (4, 3.2 if len(boxes) == 2 else 2.6)
         ax.add_patch(plt.Rectangle((x - w / 2, y - h / 2), w, h, color=palette[team], alpha=0.85, zorder=2))
-        ax.text(x, y, label, ha="center", va="center", fontsize=8, color="white", fontweight="bold", zorder=3)
+        ax.text(x, y, label, ha="center", va="center", fontsize=9.5, color="white", fontweight="bold", zorder=3)
 
 handles = [mpatches.Patch(color=c, label=f"team {i + 1}") for i, c in enumerate(palette)]
-fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=8, frameon=False)
-fig.suptitle("Conway's law: the services end up shaped like the teams (dashed = API between teams)", fontsize=10)
+fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=9.5, frameon=False, labelcolor="gray")
+fig.suptitle("Conway's law: the services end up shaped like the teams (dashed = API between teams)", fontsize=11, color="gray")
 plt.tight_layout(rect=(0, 0.06, 1, 0.95))
 buf = StringIO()
 plt.savefig(buf, format="svg", transparent=True)
