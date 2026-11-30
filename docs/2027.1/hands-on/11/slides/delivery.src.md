@@ -48,7 +48,7 @@ Lab 10: a rolling update lost **0 of ~11,900** requests — but it ships whateve
 </div>
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): this lab closes chapter 11 (roll back without a human) and builds the supply chain of chapter 12 and the performance gate of chapter 15.
+The story of the course (2027.1 planning, "The story of the course"): this lab closes chapter 11 (roll back without a human) and builds the supply chain of chapter 12 and the performance gate of chapter 15.
 -->
 
 ---

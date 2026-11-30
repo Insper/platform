@@ -22,7 +22,7 @@ controllers mantêm a realidade ali, a cada poucos segundos, para sempre. Este l
 
 !!! quote "A história até aqui"
 
-    Capítulo 11 da [história da disciplina](../../index.md#story). O [lab 9](../9/index.md) conteve o provedor de pagamento lento — na execução de teste, o `GET /orders/{id}` voltou de **9 s** na mediana para milissegundos —, mas toda mitigação do game day foi uma pessoa num terminal. O Compose numa máquina só não reinicia uma réplica morta em outro nó, não adiciona réplicas do `catalog` às 09:45 nem desfaz uma release ruim ([aula 11 — Cloud-Native](../../classes/cloud-native/index.md)). **Este lab** leva `db`, `redis` e `catalog` para um cluster kind de três nós com probes, requests e limits e um HPA, e mede quão rápido a capacidade acompanha uma rampa até 1.000 req/s, quantas requisições um rolling update perde e quanto tempo a autocura leva.
+    Capítulo 11 da [história da disciplina](../../planning.md#story). O [lab 9](../9/index.md) conteve o provedor de pagamento lento — na execução de teste, o `GET /orders/{id}` voltou de **9 s** na mediana para milissegundos —, mas toda mitigação do game day foi uma pessoa num terminal. O Compose numa máquina só não reinicia uma réplica morta em outro nó, não adiciona réplicas do `catalog` às 09:45 nem desfaz uma release ruim ([aula 11 — Cloud-Native](../../classes/cloud-native/index.md)). **Este lab** leva `db`, `redis` e `catalog` para um cluster kind de três nós com probes, requests e limits e um HPA, e mede quão rápido a capacidade acompanha uma rampa até 1.000 req/s, quantas requisições um rolling update perde e quanto tempo a autocura leva.
 
 ## Slides
 

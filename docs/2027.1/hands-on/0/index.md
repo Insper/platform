@@ -11,7 +11,7 @@ This first lab is short but important: a broken environment costs hours later, i
 
 !!! quote "The story so far"
 
-    Chapter 1 of the [story of the course](../../index.md#story). BoxOffice does not exist yet: there is a promise — a stadium show on sale at 10:00, **2 million fans for 60,000 seats**, every page under 300 ms at the 99th percentile ([class 1](../../classes/intro/index.md)) — and not a single number measured on a real machine. **This lab** installs the toolchain every lab uses, fixes the names every service will share and measures the first number of the course: how many requests per second *your* machine serves when the server does almost nothing.
+    Chapter 1 of the [story of the course](../../planning.md#story). BoxOffice does not exist yet: there is a promise — a stadium show on sale at 10:00, **2 million fans for 60,000 seats**, every page under 300 ms at the 99th percentile ([class 1](../../classes/intro/index.md)) — and not a single number measured on a real machine. **This lab** installs the toolchain every lab uses, fixes the names every service will share and measures the first number of the course: how many requests per second *your* machine serves when the server does almost nothing.
 
 ## Before you start { #before-you-start }
 

@@ -49,7 +49,7 @@ A assincronia esconde falhas: o `POST /orders` responde em **1,8 ms** (lab 7), m
 - O k6 mede de fora; este lab adiciona a visão de dentro.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 9 abre com a assincronia escondendo falhas. O lab 7 mediu o outbox em 1,8 ms no p50 contra 2,7 s síncrono a 200 pedidos/s, numa execução de teste daquele lab.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 9 abre com a assincronia escondendo falhas. O lab 7 mediu o outbox em 1,8 ms no p50 contra 2,7 s síncrono a 200 pedidos/s, numa execução de teste daquele lab.
 -->
 
 ---

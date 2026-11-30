@@ -49,7 +49,7 @@ Every replica asks PostgreSQL, and the event pages are read **~100×** more than
 - Chapter 7 before 6: reads first, with the catalog you have; seats wait for lab 6.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 7 opens with the ~100x read ratio. Lab 4 measured the front door as cheap (a fraction of a ms to a few ms at p50), so the cost of a read is the database. The labs take chapter 7 before chapter 6.
+The story of the course (2027.1 planning, "The story of the course"): chapter 7 opens with the ~100x read ratio. Lab 4 measured the front door as cheap (a fraction of a ms to a few ms at p50), so the cost of a read is the database. The labs take chapter 7 before chapter 6.
 -->
 
 ---

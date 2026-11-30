@@ -49,7 +49,7 @@ O checkout ainda espera pelo e-mail: quando o provedor cai, ninguém compra. E a
 - A requisição do fã deveria terminar no commit; o resto pode esperar numa fila.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 8 abre com o caminho de escrita síncrono e a multidão 30x maior. O lab 6 deixou o assento seguro (o naive vendeu duas vezes, 9 e 11 assentos em execuções daquele lab; pessimistic e optimistic sempre 0).
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 8 abre com o caminho de escrita síncrono e a multidão 30x maior. O lab 6 deixou o assento seguro (o naive vendeu duas vezes, 9 e 11 assentos em execuções daquele lab; pessimistic e optimistic sempre 0).
 -->
 
 ---

@@ -47,7 +47,7 @@ Fans ask *"two seats under R$ 300 on Saturday?"* The answer comes from a model: 
 </div>
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 13 opens with a new kind of dependency, not more traffic.
+The story of the course (2027.1 planning, "The story of the course"): chapter 13 opens with a new kind of dependency, not more traffic.
 -->
 
 ---

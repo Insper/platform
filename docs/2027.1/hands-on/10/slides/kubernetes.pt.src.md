@@ -48,7 +48,7 @@ O lab 9 trouxe o `GET /orders/{id}` de **9 s** na mediana de volta a milissegund
 </div>
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 11 abre com o que o Compose numa máquina só não faz — curar, escalar às 09:45, desfazer.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 11 abre com o que o Compose numa máquina só não faz — curar, escalar às 09:45, desfazer.
 -->
 
 ---

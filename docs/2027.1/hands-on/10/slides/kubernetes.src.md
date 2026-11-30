@@ -48,7 +48,7 @@ Lab 9 brought `GET /orders/{id}` from **9 s** at the median back to milliseconds
 </div>
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 11 opens with what Compose on one machine cannot do — heal, scale at 09:45, roll back.
+The story of the course (2027.1 planning, "The story of the course"): chapter 11 opens with what Compose on one machine cannot do — heal, scale at 09:45, roll back.
 -->
 
 ---

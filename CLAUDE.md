@@ -125,7 +125,7 @@ Each lab has "Start state", "Catch up" (link to `../<N-1>/boxoffice-after-lab-<N
 state", and must be followable by a student alone: full files, commands with their directory,
 "You should see…" checkpoints, troubleshooting, clean-up, deliverable checklist.
 
-**Every lab sits in the story of the course** (the chapter table of `2027.1/index.md#story`): its overview opens,
+**Every lab sits in the story of the course** (the chapter table of `2027.1/planning.md#story`): its overview opens,
 right after the goal, with `!!! quote "The story so far"` (pt `"A história até aqui"`: the chapter, where BoxOffice
 stands after the previous lab with the number it measured, the problem that opens this lab and what it builds and
 measures) and ends with `## What breaks next { #what-breaks-next }` (pt `## O que quebra em seguida`: what this lab's
@@ -142,7 +142,7 @@ uv run scripts/handouts/snapshots.py --check   # includes exist, YAML/JSON parse
 
 ### Classes (2027.1): one story, linked to the code
 
-The classes are chapters of one story (`2027.1/index.md#story`: problem → class → lab → code → scenario).
+The classes are chapters of one story (`2027.1/planning.md#story`: problem → class → lab → code → scenario).
 Each overview has `!!! quote "The story so far"` before the learning objectives and
 `## What breaks next { #what-breaks-next }` after the key takeaways; each subpage has
 `## How it connects { #how-it-connects }` and a `!!! success "Best practices"` box right before its pitfalls

@@ -577,7 +577,7 @@ Flash-sale checkout: 1 500 req/s, half of them writes (orders), on a DB Cluster 
 
 ## BoxOffice, chapter by chapter { #boxoffice }
 
-The scenarios below follow the system the 2027.1 course builds, with the names and numbers of the class pages and of the lab code: each one is a chapter of the [story](../../2027.1/index.md#story) or a lab, set up so that the problem appears at the load the page states.
+The scenarios below follow the system the 2027.1 course builds, with the names and numbers of the class pages and of the lab code: each one is a chapter of the [story](../../2027.1/planning.md#story) or a lab, set up so that the problem appears at the load the page states.
 
 ## BoxOffice: the 10:00 on-sale on one database { #boxoffice-onsale }
 

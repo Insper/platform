@@ -49,7 +49,7 @@ tempo de serviço.
 - O tempo de serviço medido hoje é a referência de todo lab seguinte.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 1 abre o capítulo 2: o serviço único e o banco único que a aula 2 confere no papel.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 1 abre o capítulo 2: o serviço único e o banco único que a aula 2 confere no papel.
 -->
 
 ---

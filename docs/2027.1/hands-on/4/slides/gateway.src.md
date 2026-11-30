@@ -48,7 +48,7 @@ The edge limits **20 requests/s per key**, but the key is a header the client pi
 - No replica keeps a session: the token travels with each request.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): every chapter opens with the number the previous one left. Lab 4 closes chapter 4 (identity) and builds the front door of chapter 5 (stateless services).
+The story of the course (2027.1 planning, "The story of the course"): every chapter opens with the number the previous one left. Lab 4 closes chapter 4 (identity) and builds the front door of chapter 5 (stateless services).
 -->
 
 ---

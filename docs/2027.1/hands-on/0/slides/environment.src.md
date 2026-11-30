@@ -48,7 +48,7 @@ On sale at 10:00: **2 M fans, 60 k seats**, p99 under 300 ms. How many requests 
 - Every later number of the course is compared with this one.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): every chapter opens with the number the previous one left.
+The story of the course (2027.1 planning, "The story of the course"): every chapter opens with the number the previous one left.
 -->
 
 ---

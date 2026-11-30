@@ -5,7 +5,7 @@ Esta disciplina trata dessa camada — as decisões que ficam *acima* do código
 
 !!! quote "A história até aqui"
 
-    Capítulo 1 da [história da disciplina](../../index.md#story). A BoxOffice é, por enquanto, um serviço e um banco de dados — e ninguém escreveu o que "funcionar" significa: quantos fãs, com que rapidez, com que disponibilidade e o que nunca pode acontecer. **Esta aula** responde: o que a BoxOffice precisa fazer e quão bem — em números contra os quais um design possa ser conferido?
+    Capítulo 1 da [história da disciplina](../../planning.md#story). A BoxOffice é, por enquanto, um serviço e um banco de dados — e ninguém escreveu o que "funcionar" significa: quantos fãs, com que rapidez, com que disponibilidade e o que nunca pode acontecer. **Esta aula** responde: o que a BoxOffice precisa fazer e quão bem — em números contra os quais um design possa ser conferido?
 
 !!! objectives "Objetivos de aprendizagem"
 

@@ -9,7 +9,7 @@
 
 !!! quote "The story so far"
 
-    Chapters 2 and 3 of the [story of the course](../../index.md#story). [Lab 1](../1/index.md) built `catalog` and measured its service time with one user: a few milliseconds for a detail, tens for a listing (in lab 1's example run, ~11 ms and ~42 ms at the 95th percentile). [Class 2](../../classes/estimation/index.md) did the arithmetic for 10:00: **~33,000 holds/s** of demand against **~1,100** that one database sustains at a sane utilization — an estimate built on an *assumed* service time. **This lab** writes load, stress and sweep tests with k6, measures the knee of one `catalog` instance and names its bottleneck with gauges from inside the service: the number that replaces the assumption.
+    Chapters 2 and 3 of the [story of the course](../../planning.md#story). [Lab 1](../1/index.md) built `catalog` and measured its service time with one user: a few milliseconds for a detail, tens for a listing (in lab 1's example run, ~11 ms and ~42 ms at the 95th percentile). [Class 2](../../classes/estimation/index.md) did the arithmetic for 10:00: **~33,000 holds/s** of demand against **~1,100** that one database sustains at a sane utilization — an estimate built on an *assumed* service time. **This lab** writes load, stress and sweep tests with k6, measures the knee of one `catalog` instance and names its bottleneck with gauges from inside the service: the number that replaces the assumption.
 
 ## Before you start { #before-you-start }
 

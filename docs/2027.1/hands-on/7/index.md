@@ -23,7 +23,7 @@ the [transactional outbox](../../classes/messaging/patterns/index.md#transaction
 
 !!! quote "The story so far"
 
-    Chapter 8 of the [story of the course](../../index.md#story). [Lab 6](../6/index.md) made the seat
+    Chapter 8 of the [story of the course](../../planning.md#story). [Lab 6](../6/index.md) made the seat
     safe: with a row lock or a version check the double-booking audit ends at 0, where the naive version
     sold seats twice (9 and 11 in runs for that lab). The write path is still one synchronous chain, and
     the crowd is still 30 times too big: about 33,000 holds/s arrive for the ~1,100 one database can take

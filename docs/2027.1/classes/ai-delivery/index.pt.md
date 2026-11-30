@@ -4,7 +4,7 @@ Nada disso é problema dos modelos. As mesmas ferramentas, bem projetadas, reduz
 
 !!! quote "A história até aqui"
 
-    Capítulo 14 da [história da disciplina](../../index.md#story). Toda mudança na BoxOffice passa pelo pipeline do [lab 11](../../hands-on/11/index.md) — build, testes, varredura, assinatura, canary — e, desde a [aula 13](../ai-systems/index.md), um modelo roda dentro do produto. Agora os mesmos modelos escrevem o código e as mudanças chegam mais rápido do que as pessoas que as revisam, testam e liberam. **Esta aula** responde: onde a IA pode acelerar a entrega sem virar quem aprova o próprio trabalho?
+    Capítulo 14 da [história da disciplina](../../planning.md#story). Toda mudança na BoxOffice passa pelo pipeline do [lab 11](../../hands-on/11/index.md) — build, testes, varredura, assinatura, canary — e, desde a [aula 13](../ai-systems/index.md), um modelo roda dentro do produto. Agora os mesmos modelos escrevem o código e as mudanças chegam mais rápido do que as pessoas que as revisam, testam e liberam. **Esta aula** responde: onde a IA pode acelerar a entrega sem virar quem aprova o próprio trabalho?
 
 !!! objectives "Objetivos de aprendizagem"
 

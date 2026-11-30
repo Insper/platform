@@ -48,7 +48,7 @@ At 10:00:00 about **100,000 requests/s** reach the edge; one replica keeps its l
 - With three, one can also fail while the others keep serving.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): every chapter opens with the number the previous one left. Lab 3 builds the edge of chapter 4 (class 4, Traffic & Edge).
+The story of the course (2027.1 planning, "The story of the course"): every chapter opens with the number the previous one left. Lab 3 builds the edge of chapter 4 (class 4, Traffic & Edge).
 -->
 
 ---

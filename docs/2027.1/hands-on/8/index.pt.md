@@ -25,7 +25,7 @@ caos do lab 9 não têm nada para mostrar.
 
 !!! quote "A história até aqui"
 
-    Capítulo 9 da [história da disciplina](../../index.md#story). O [Lab 7](../7/index.md) tirou o
+    Capítulo 9 da [história da disciplina](../../planning.md#story). O [Lab 7](../7/index.md) tirou o
     trabalho lento da requisição: numa execução de teste daquele lab, a 200 pedidos/s o `POST /orders`
     respondeu em 1,8 ms no p50 com o outbox contra 2,7 s com o e-mail dentro da requisição; uma queda de
     20 s do `notification` não derrubou nenhum pedido. A assincronia tem um preço: as falhas deixam de

@@ -49,7 +49,7 @@ Os serviços stateless empurram toda reserva para o banco. Às 10:00 chegam **~3
 - Feito depois do capítulo 7: um assento, ao contrário de uma página de evento, nunca vem de uma cópia.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 6 abre com os serviços stateless empurrando toda decisão para o banco. Os labs o fazem depois do cache do lab 5 (cerca de 70% de hits em um minuto de um cache frio, numa execução daquele lab).
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 6 abre com os serviços stateless empurrando toda decisão para o banco. Os labs o fazem depois do cache do lab 5 (cerca de 70% de hits em um minuto de um cache frio, numa execução daquele lab).
 -->
 
 ---

@@ -49,7 +49,7 @@ At 10:00 the demand is **~33,000 holds/s**; one PostgreSQL does **~1,100**. Firs
 - The service time you measure today is the reference for every later lab.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): every chapter opens with the number the previous one left. Lab 1 opens chapter 2: the one service and one database that class 2 checks on paper.
+The story of the course (2027.1 planning, "The story of the course"): every chapter opens with the number the previous one left. Lab 1 opens chapter 2: the one service and one database that class 2 checks on paper.
 -->
 
 ---

@@ -49,7 +49,7 @@ O cliente do lab 9 desiste depois de **1 s e 3 tentativas**. Num dia de provedor
 - O provedor conta — depois, talvez duas vezes — se a gente verificar e escutar.
 
 <!--
-A história da disciplina (visão geral de 2027.1); os 133 vêm do simulador idempotent-retry com o cliente do lab 9 e o provedor lento.
+A história da disciplina (planejamento de 2027.1); os 133 vêm do simulador idempotent-retry com o cliente do lab 9 e o provedor lento.
 -->
 
 ---

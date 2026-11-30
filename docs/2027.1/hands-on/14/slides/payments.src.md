@@ -49,7 +49,7 @@ Lab 9's client gives up after **1 s and 3 attempts**. On a slow provider day, **
 - The provider does — later, maybe twice — if we verify it and listen.
 
 <!--
-The story of the course (2027.1 overview); the 133 come from the idempotent-retry simulator with lab 9's client and the slow provider.
+The story of the course (2027.1 planning); the 133 come from the idempotent-retry simulator with lab 9's client and the slow provider.
 -->
 
 ---

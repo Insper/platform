@@ -49,7 +49,7 @@ Toda réplica pergunta ao PostgreSQL e as páginas de evento são lidas **~100×
 - Capítulo 7 antes do 6: primeiro as leituras, com o catalog que você tem; assentos no lab 6.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 7 abre com a razão de ~100x leituras por escrita. O lab 4 mediu a porta de entrada como barata (de uma fração de ms a poucos ms no p50), então o custo de uma leitura é o banco. Os labs fazem o capítulo 7 antes do 6.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 7 abre com a razão de ~100x leituras por escrita. O lab 4 mediu a porta de entrada como barata (de uma fração de ms a poucos ms no p50), então o custo de uma leitura é o banco. Os labs fazem o capítulo 7 antes do 6.
 -->
 
 ---

@@ -9,7 +9,7 @@ No lab 2 você encontrou o joelho de uma única instância do `catalog`. O jeito
 
 !!! quote "A história até aqui"
 
-    Capítulo 4 da [história da disciplina](../../index.md#story). O [lab 2](../2/index.md) mediu o joelho de um `catalog`: ele sai da meta de latência com algumas centenas de requisições por segundo (300–400 req/s na execução de exemplo da página), com o pool ou o PostgreSQL cheio. Às 10:00:00, dois milhões de celulares mandam cerca de **100.000 requisições/s** para a borda ([aula 3](../../classes/distributed/index.md)) e, com uma única instância, uma queda ou um deploy derruba o BoxOffice. **Este lab** constrói a borda da [aula 4](../../classes/edge/index.md) — o Nginx sobre três réplicas, com health checks passivos, timeouts, retentativas e um limite de taxa por chave — e mede a escala horizontal: 3× as réplicas dão 3× a capacidade?
+    Capítulo 4 da [história da disciplina](../../planning.md#story). O [lab 2](../2/index.md) mediu o joelho de um `catalog`: ele sai da meta de latência com algumas centenas de requisições por segundo (300–400 req/s na execução de exemplo da página), com o pool ou o PostgreSQL cheio. Às 10:00:00, dois milhões de celulares mandam cerca de **100.000 requisições/s** para a borda ([aula 3](../../classes/distributed/index.md)) e, com uma única instância, uma queda ou um deploy derruba o BoxOffice. **Este lab** constrói a borda da [aula 4](../../classes/edge/index.md) — o Nginx sobre três réplicas, com health checks passivos, timeouts, retentativas e um limite de taxa por chave — e mede a escala horizontal: 3× as réplicas dão 3× a capacidade?
 
 ## Antes de começar { #before-you-start }
 

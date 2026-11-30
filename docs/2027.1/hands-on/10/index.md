@@ -21,7 +21,7 @@ every few seconds, forever. This lab is the hands-on side of the
 
 !!! quote "The story so far"
 
-    Chapter 11 of the [story of the course](../../index.md#story). [Lab 9](../9/index.md) contained the slow payment provider — in its test run, `GET /orders/{id}` went from **9 s** at the median back to milliseconds — but every mitigation of its game day was a person at a terminal. Compose on one machine does not restart a dead replica on another node, add `catalog` replicas at 09:45 or roll a bad release back ([class 11 — Cloud-Native](../../classes/cloud-native/index.md)). **This lab** moves `db`, `redis` and `catalog` to a three-node kind cluster with probes, requests and limits and an HPA, and measures how fast capacity follows a ramp to 1,000 req/s, how many requests a rolling update loses and how long self-healing takes.
+    Chapter 11 of the [story of the course](../../planning.md#story). [Lab 9](../9/index.md) contained the slow payment provider — in its test run, `GET /orders/{id}` went from **9 s** at the median back to milliseconds — but every mitigation of its game day was a person at a terminal. Compose on one machine does not restart a dead replica on another node, add `catalog` replicas at 09:45 or roll a bad release back ([class 11 — Cloud-Native](../../classes/cloud-native/index.md)). **This lab** moves `db`, `redis` and `catalog` to a three-node kind cluster with probes, requests and limits and an HPA, and measures how fast capacity follows a ramp to 1,000 req/s, how many requests a rolling update loses and how long self-healing takes.
 
 ## Slides
 

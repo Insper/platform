@@ -48,7 +48,7 @@ Class 2 estimated **~33,000 holds/s** against **~1,100** for one database, on an
 - Measured, not assumed: the knee and the resource that fills.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): every chapter opens with the number the previous one left. Lab 2 closes chapter 2 and opens chapter 3.
+The story of the course (2027.1 planning, "The story of the course"): every chapter opens with the number the previous one left. Lab 2 closes chapter 2 and opens chapter 3.
 -->
 
 ---

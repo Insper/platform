@@ -48,7 +48,7 @@ A aula 2 estimou **~33.000 holds/s** contra **~1.100** de um banco, sobre um tem
 - Medido, não suposto: o joelho e o recurso que enche.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 2 fecha o capítulo 2 e abre o capítulo 3.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 2 fecha o capítulo 2 e abre o capítulo 3.
 -->
 
 ---

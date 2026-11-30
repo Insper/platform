@@ -11,7 +11,7 @@ Este primeiro lab é curto, mas importante: um ambiente quebrado custa horas dep
 
 !!! quote "A história até aqui"
 
-    Capítulo 1 da [história da disciplina](../../index.md#story). O BoxOffice ainda não existe: há uma promessa — um show de estádio à venda às 10:00, **2 milhões de fãs para 60.000 lugares**, toda página abaixo de 300 ms no percentil 99 ([aula 1](../../classes/intro/index.md)) — e nem um único número medido numa máquina de verdade. **Este lab** instala as ferramentas que todo lab usa, fixa os nomes que todos os serviços vão compartilhar e mede o primeiro número da disciplina: quantas requisições por segundo a *sua* máquina atende quando o servidor quase não faz nada.
+    Capítulo 1 da [história da disciplina](../../planning.md#story). O BoxOffice ainda não existe: há uma promessa — um show de estádio à venda às 10:00, **2 milhões de fãs para 60.000 lugares**, toda página abaixo de 300 ms no percentil 99 ([aula 1](../../classes/intro/index.md)) — e nem um único número medido numa máquina de verdade. **Este lab** instala as ferramentas que todo lab usa, fixa os nomes que todos os serviços vão compartilhar e mede o primeiro número da disciplina: quantas requisições por segundo a *sua* máquina atende quando o servidor quase não faz nada.
 
 ## Antes de começar { #before-you-start }
 

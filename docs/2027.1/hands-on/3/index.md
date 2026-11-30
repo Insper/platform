@@ -9,7 +9,7 @@ In lab 2 you found the knee of a single `catalog` instance. The simplest way to 
 
 !!! quote "The story so far"
 
-    Chapter 4 of the [story of the course](../../index.md#story). [Lab 2](../2/index.md) measured the knee of one `catalog`: it leaves its latency target at a few hundred requests per second (300–400 req/s in the page's example run), with the pool or PostgreSQL full. At 10:00:00, two million phones send about **100,000 requests/s** to the edge ([class 3](../../classes/distributed/index.md)) and, with a single instance, a crash or a deploy takes BoxOffice down. **This lab** builds the edge of [class 4](../../classes/edge/index.md) — Nginx over three replicas, with passive health checks, timeouts, retries and a rate limit per key — and measures scale-out: does 3× the replicas give 3× the capacity?
+    Chapter 4 of the [story of the course](../../planning.md#story). [Lab 2](../2/index.md) measured the knee of one `catalog`: it leaves its latency target at a few hundred requests per second (300–400 req/s in the page's example run), with the pool or PostgreSQL full. At 10:00:00, two million phones send about **100,000 requests/s** to the edge ([class 3](../../classes/distributed/index.md)) and, with a single instance, a crash or a deploy takes BoxOffice down. **This lab** builds the edge of [class 4](../../classes/edge/index.md) — Nginx over three replicas, with passive health checks, timeouts, retries and a rate limit per key — and measures scale-out: does 3× the replicas give 3× the capacity?
 
 ## Before you start { #before-you-start }
 

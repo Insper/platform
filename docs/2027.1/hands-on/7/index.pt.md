@@ -24,7 +24,7 @@ o [transactional outbox](../../classes/messaging/patterns/index.md#transactional
 
 !!! quote "A história até aqui"
 
-    Capítulo 8 da [história da disciplina](../../index.md#story). O [Lab 6](../6/index.md) deixou o
+    Capítulo 8 da [história da disciplina](../../planning.md#story). O [Lab 6](../6/index.md) deixou o
     assento seguro: com um lock de linha ou uma verificação de versão a auditoria de vendas duplicadas
     termina em 0, enquanto a versão ingênua vendeu assentos duas vezes (9 e 11 em execuções daquele lab).
     O caminho de escrita ainda é uma única cadeia síncrona e a multidão ainda é 30 vezes grande demais:

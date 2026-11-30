@@ -47,7 +47,7 @@ Os fãs perguntam *"dois lugares abaixo de R$ 300 no sábado?"* A resposta vem d
 </div>
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 13 abre com um novo tipo de dependência, não com mais tráfego.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 13 abre com um novo tipo de dependência, não com mais tráfego.
 -->
 
 ---

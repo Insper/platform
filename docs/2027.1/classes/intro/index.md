@@ -5,7 +5,7 @@ This course is about that layer — the decisions that sit *above* the code and 
 
 !!! quote "The story so far"
 
-    Chapter 1 of the [story of the course](../../index.md#story). BoxOffice is, for now, one service and one database — and nobody has written down what "works" means: how many fans, how fast, how available, and what must never happen. **This class** answers: what must BoxOffice do, and how well — stated as numbers that a design can be checked against?
+    Chapter 1 of the [story of the course](../../planning.md#story). BoxOffice is, for now, one service and one database — and nobody has written down what "works" means: how many fans, how fast, how available, and what must never happen. **This class** answers: what must BoxOffice do, and how well — stated as numbers that a design can be checked against?
 
 !!! objectives "Learning objectives"
 

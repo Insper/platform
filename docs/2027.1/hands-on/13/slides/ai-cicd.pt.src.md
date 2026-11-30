@@ -51,7 +51,7 @@ No lab 12, só trocar o modelo levou as respostas ancoradas de **1 para 5 em 10*
 - O pipeline do lab 11 foi dimensionado para dez mudanças por dia, revisadas à mão.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 14 abre quando as mudanças passam à frente de quem as revisa.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 14 abre quando as mudanças passam à frente de quem as revisa.
 -->
 
 ---

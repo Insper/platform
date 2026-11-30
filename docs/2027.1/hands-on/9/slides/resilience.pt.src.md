@@ -49,7 +49,7 @@ Roteiro: (1) a cascata; (2) payment, psp, Toxiproxy; (3) timeout; (4) retry + id
 - Neste lab, o Toxiproxy soma 3 s a cada chamada ao `payment`.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): o capítulo 10 abre com o provedor lento que o dashboard do lab 8 enxerga, mas não segura.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): o capítulo 10 abre com o provedor lento que o dashboard do lab 8 enxerga, mas não segura.
 -->
 
 ---

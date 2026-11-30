@@ -48,7 +48,7 @@ Capítulo 4 da história. Roteiro: (1) por que escalar horizontalmente; (2) a to
 - Com três, uma também pode falhar enquanto as outras continuam atendendo.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 3 constrói a borda do capítulo 4 (aula 4, Tráfego e Borda).
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 3 constrói a borda do capítulo 4 (aula 4, Tráfego e Borda).
 -->
 
 ---

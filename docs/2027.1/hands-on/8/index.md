@@ -25,7 +25,7 @@ otherwise the chaos experiments of lab 9 have nothing to show.
 
 !!! quote "The story so far"
 
-    Chapter 9 of the [story of the course](../../index.md#story). [Lab 7](../7/index.md) took the slow
+    Chapter 9 of the [story of the course](../../planning.md#story). [Lab 7](../7/index.md) took the slow
     work out of the request: in a test run for that lab, at 200 orders/s `POST /orders` answered in
     1.8 ms at p50 with the outbox against 2.7 s with the e-mail inline, and a 20 s `notification` outage
     failed no order. Asynchrony has a price: failures stop showing up in requests. An order whose e-mail

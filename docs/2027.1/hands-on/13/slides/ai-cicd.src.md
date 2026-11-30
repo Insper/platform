@@ -51,7 +51,7 @@ In lab 12, swapping the model alone took grounded answers from **1 to 5 of 10**.
 - The pipeline of lab 11 was sized for ten changes a day, reviewed by hand.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 14 opens when changes outpace the people who review them.
+The story of the course (2027.1 planning, "The story of the course"): chapter 14 opens when changes outpace the people who review them.
 -->
 
 ---

@@ -49,7 +49,7 @@ Checkout still waits for the e-mail: when the provider is down, nobody can buy. 
 - The fan's request should end at the commit; the rest can wait in a queue.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 8 opens with the synchronous write path and the 30x crowd. Lab 6 left the seat safe (naive double-booked, 9 and 11 seats in runs for that lab; pessimistic and optimistic always 0).
+The story of the course (2027.1 planning, "The story of the course"): chapter 8 opens with the synchronous write path and the 30x crowd. Lab 6 left the seat safe (naive double-booked, 9 and 11 seats in runs for that lab; pessimistic and optimistic always 0).
 -->
 
 ---

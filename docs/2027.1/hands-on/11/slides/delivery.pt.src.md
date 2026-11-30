@@ -48,7 +48,7 @@ Lab 10: um rolling update perdeu **0 de ~11.900** requisições — mas entrega 
 </div>
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): este lab fecha o capítulo 11 (desfazer sem um humano) e constrói a cadeia de suprimentos do capítulo 12 e o portão de desempenho do capítulo 15.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): este lab fecha o capítulo 11 (desfazer sem um humano) e constrói a cadeia de suprimentos do capítulo 12 e o portão de desempenho do capítulo 15.
 -->
 
 ---

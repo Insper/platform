@@ -49,7 +49,7 @@ A borda limita **20 requisições/s por chave**, mas a chave é um cabeçalho qu
 - Nenhuma réplica guarda sessão: o token viaja com cada requisição.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 4 fecha o capítulo 4 (identidade) e constrói a porta de entrada do capítulo 5 (serviços stateless).
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou. O lab 4 fecha o capítulo 4 (identidade) e constrói a porta de entrada do capítulo 5 (serviços stateless).
 -->
 
 ---

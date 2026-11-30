@@ -49,7 +49,7 @@ Outline: (1) the cascade; (2) payment, psp, Toxiproxy; (3) timeout; (4) retry + 
 - In this lab, Toxiproxy adds 3 s to every call to `payment`.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 10 opens with the slow provider that lab 8's dashboard can see but not stop.
+The story of the course (2027.1 planning, "The story of the course"): chapter 10 opens with the slow provider that lab 8's dashboard can see but not stop.
 -->
 
 ---

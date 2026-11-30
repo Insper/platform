@@ -48,7 +48,7 @@ Asynchrony hides failures: `POST /orders` answers in **1.8 ms** (lab 7), yet an 
 - k6 measures from the outside; this lab adds the inside view.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 9 opens with asynchrony hiding failures. Lab 7 measured the outbox at 1.8 ms p50 against 2.7 s inline at 200 orders/s, in a test run for that lab.
+The story of the course (2027.1 planning, "The story of the course"): chapter 9 opens with asynchrony hiding failures. Lab 7 measured the outbox at 1.8 ms p50 against 2.7 s inline at 200 orders/s, in a test run for that lab.
 -->
 
 ---

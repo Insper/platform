@@ -48,7 +48,7 @@ Roteiro: (1) o que o BoxOffice vira em 13 labs; (2) as ferramentas; (3) a tabela
 - Todo número seguinte da disciplina é comparado com este.
 
 <!--
-A história da disciplina (visão geral de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou.
+A história da disciplina (planejamento de 2027.1, "A história da disciplina"): todo capítulo abre com o número que o anterior deixou.
 -->
 
 ---

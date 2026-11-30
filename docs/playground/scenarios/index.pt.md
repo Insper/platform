@@ -577,7 +577,7 @@ Checkout da venda relâmpago: 1 500 req/s, metade escritas (pedidos), num DB Clu
 
 ## BoxOffice, capítulo a capítulo { #boxoffice }
 
-Os cenários abaixo seguem o sistema que o curso 2027.1 constrói, com os nomes e os números das páginas das aulas e do código dos labs: cada um é um capítulo da [história](../../2027.1/index.md#story) ou um lab, montado para que o problema apareça na carga que a página informa.
+Os cenários abaixo seguem o sistema que o curso 2027.1 constrói, com os nomes e os números das páginas das aulas e do código dos labs: cada um é um capítulo da [história](../../2027.1/planning.md#story) ou um lab, montado para que o problema apareça na carga que a página informa.
 
 ## BoxOffice: a abertura das 10:00 em um banco { #boxoffice-onsale }
 

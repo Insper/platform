@@ -49,7 +49,7 @@ Stateless services push every hold into the database. At 10:00 **~33,000 holds/s
 - Taken after chapter 7: a seat, unlike an event page, can never come from a copy.
 
 <!--
-The story of the course (2027.1 overview, "The story of the course"): chapter 6 opens with stateless services pushing every decision into the database. The labs take it after the cache of lab 5 (about 70% hits in one minute of a cold run, in a run for that lab).
+The story of the course (2027.1 planning, "The story of the course"): chapter 6 opens with stateless services pushing every decision into the database. The labs take it after the cache of lab 5 (about 70% hits in one minute of a cold run, in a run for that lab).
 -->
 
 ---

@@ -9,7 +9,7 @@
 
 !!! quote "A história até aqui"
 
-    Capítulos 2 e 3 da [história da disciplina](../../index.md#story). O [lab 1](../1/index.md) construiu o `catalog` e mediu o seu tempo de serviço com um usuário: alguns milissegundos para um detalhe, dezenas para uma listagem (na execução de exemplo do lab 1, ~11 ms e ~42 ms no percentil 95). A [aula 2](../../classes/estimation/index.md) fez a conta das 10:00: **~33.000 holds/s** de demanda contra **~1.100** que um banco sustenta numa utilização sensata — uma estimativa feita sobre um tempo de serviço *suposto*. **Este lab** escreve testes de carga, de estresse e de varredura com o k6, mede o joelho de uma instância do `catalog` e nomeia o seu gargalo com medidores de dentro do serviço: o número que substitui a suposição.
+    Capítulos 2 e 3 da [história da disciplina](../../planning.md#story). O [lab 1](../1/index.md) construiu o `catalog` e mediu o seu tempo de serviço com um usuário: alguns milissegundos para um detalhe, dezenas para uma listagem (na execução de exemplo do lab 1, ~11 ms e ~42 ms no percentil 95). A [aula 2](../../classes/estimation/index.md) fez a conta das 10:00: **~33.000 holds/s** de demanda contra **~1.100** que um banco sustenta numa utilização sensata — uma estimativa feita sobre um tempo de serviço *suposto*. **Este lab** escreve testes de carga, de estresse e de varredura com o k6, mede o joelho de uma instância do `catalog` e nomeia o seu gargalo com medidores de dentro do serviço: o número que substitui a suposição.
 
 ## Antes de começar { #before-you-start }
 
