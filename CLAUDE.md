@@ -116,6 +116,18 @@ The simulator code is `docs/assets/javascripts/playground/*.js` +
 `assets/stylesheets/playground.css`; engine tests: `node scripts/playground/test_engine.mjs`.
 `SDP.catalogBase` in `catalog.js` sets where "Learn more" points (the edition's component catalog).
 
+### The look of 2027.1
+
+2027.1 has its own look on top of the site theme: `assets/javascripts/edition.js` sets `<html data-edition="2027.1">`
+on its pages and `assets/stylesheets/edition-2027.css` styles only `[data-edition="2027.1"]` (wider grid, Barlow
+Condensed for h1/h2 and numerals, tables without a box, admonitions with a colored left rule). Its colors have a meaning:
+signal (the number that opens a problem, the story quote), class, lab, exam — light and dark tokens at the top of the file.
+`2027.1/planning.md` hides the toc and is built from HTML components with Markdown inside: the story as ticket stubs
+(`.story-spine` > `h3.spine-part` per part, `.chapter` with `.chapter-no`, `.chapter-title`, `.chapter-problem` and a
+`dl.chapter-refs`, `.chapter-handoff` between chapters), the semester bar (`ol.semester`, `--w` = weeks), the week table
+inside `.week-board` (links to `classes/` and `hands-on/` become class and lab chips) and the steps of a week (`.week-flow`).
+When a chapter changes, edit both languages: the stub, the hand-off and the week row.
+
 ### Hands-on labs (2027.1): incremental and autonomous
 
 One student repository, `boxoffice/`, grows from lab 0 to lab 14. `docs/2027.1/hands-on/<n>/code/` is

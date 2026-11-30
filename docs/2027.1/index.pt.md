@@ -1,5 +1,3 @@
-# Arquitetura de Sistemas — 2027.1 { #system-architecture-20271 }
-
 ## Informações { #information }
 
 | | Turma A | Turma B |

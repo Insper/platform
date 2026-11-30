@@ -18,6 +18,8 @@ extra_css = [
   "assets/stylesheets/csim.css",
   "assets/stylesheets/quiz.css",
   "assets/stylesheets/diagram.css",
+  # the look of the 2027.1 edition (pages marked by edition.js)
+  "assets/stylesheets/edition-2027.css",
 ]
 extra_javascript = [
   "assets/javascripts/mathjax.js",
@@ -36,6 +38,8 @@ extra_javascript = [
   "assets/javascripts/roadmap.js",
   # concept simulators (2027.1): the core loads each page's modules (csim/<name>.js) on demand
   "assets/javascripts/csim/core.js",
+  # <html data-edition="…"> on the pages of an edition (2027.1 has its own look)
+  "assets/javascripts/edition.js",
   # circles today in the edition calendars (.calendar-wrap)
   "assets/javascripts/calendar-today.js",
   # System Design Playground (2027.1): order matters

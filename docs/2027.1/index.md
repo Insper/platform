@@ -1,5 +1,3 @@
-# System Architecture — 2027.1
-
 ## Information
 
 | | Class A | Class B |
