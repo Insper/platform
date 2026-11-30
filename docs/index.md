@@ -3,6 +3,12 @@
 
 <div class="grid cards" markdown>
 
+-   __[![](./2027.1/2026.2.jpg){ .rounded-corners .width-full}](./2027.1/)__
+
+    ---
+
+    [2027.1](./2027.1/)
+
 -   __[![](./2026.2/2026.2.jpg){ .rounded-corners .width-full}](./2026.2/)__
 
     ---
