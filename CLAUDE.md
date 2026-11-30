@@ -127,6 +127,8 @@ signal (the number that opens a problem, the story quote), class, lab, exam — 
 `dl.chapter-refs`, `.chapter-handoff` between chapters), the semester bar (`ol.semester`, `--w` = weeks), the week table
 inside `.week-board` (links to `classes/` and `hands-on/` become class and lab chips) and the steps of a week (`.week-flow`).
 When a chapter changes, edit both languages: the stub, the hand-off and the week row.
+Its `## Lab deliverables { #lab-deliverables }` matrix (what every student hands in and what is optional, per lab) guides the
+semester: when a lab's deliverable checklist changes, update its row in both languages.
 
 ### Hands-on labs (2027.1): incremental and autonomous
 

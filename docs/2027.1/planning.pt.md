@@ -464,3 +464,31 @@ A ordem segue a [história da disciplina](#story): cada aula parte do problema q
 5. **Toda semana**: uma etapa do projeto (veja os [marcos](exercises/project/milestones/index.md)).
 
 </div>
+
+## Entregas dos labs { #lab-deliverables }
+
+Neste semestre as entregas giram em torno dos labs. A matriz diz, para cada lab, o que **todos** os estudantes entregam e o que é **opcional**. Todo lab entrega também a tag `labN` no repositório e o `results/labN.md` com a medição principal. O critério da coluna "todos" é o código de que os labs seguintes dependem, funcionando, e a medição central do lab. Opcional é o experimento e o seu relatório, não o código: os labs são incrementais e os arquivos de um item opcional entram no repositório de qualquer jeito (pelo overlay ou pelo zip de *catch-up*), então pular um opcional não quebra o lab seguinte.
+
+| Lab | Todos | Opcional |
+|-|-|-|
+| [0 — Linha de base](hands-on/0/index.md) | `check-env.sh` imprime `All set.`; repositório `boxoffice` no GitHub; tabela da linha de base (1, 10 e 50 usuários virtuais, VUs, *virtual users*) | Conferência da Lei de Little; cenário `monolith` no playground |
+| [1 — Catalog](hands-on/1/index.md) | `catalog` sobe com Flyway V1/V2; endpoints corretos, inclusive `400`/`404` em `problem+json`; `smoke.js` passa nos limites | Documento OpenAPI em `/catalog/openapi` |
+| [2 — Sob carga](hands-on/2/index.md) | Scripts no repositório; duas varreduras (pool 10 e 30) com joelho e capacidade; parágrafo "qual é o gargalo e qual a evidência" | Tabela da Lei de Little; relatório do teste de estresse |
+| [3 — Réplicas e borda](hands-on/3/index.md) | 3 réplicas + Nginx; distribuição 3/3/3; varreduras com 1 e 3 réplicas com eficiência de escala | Experimento de falha (stop/pause); tabela de limite de taxa |
+| [4 — Auth e gateway](hands-on/4/index.md) | `auth` + `gateway` no caminho; sessão curl com `201`, `200`, `401`, `403` e update de admin; teste de falsificação do `X-User-Id`; tabela de custo dos saltos | Capacidade de login |
+| [5 — Cache](hands-on/5/index.md) | Redis + `EventCache`; `X-Cache` MISS → HIT; update invalida a entrada; Redis parado não derruba o `catalog`; três execuções e capacidade | Tabela da debandada (*stampede*); estatísticas do Redis |
+| [6 — Dados em escala](hands-on/6/index.md) | `inventory` atrás do gateway; venda relâmpago com as 3 estratégias e auditoria (`naive` com venda dupla, as outras com 0); `EXPLAIN ANALYZE` antes e depois do índice | Réplica e ler-o-que-escreveu (*read-your-writes*); PgBouncer; failover e *split brain* |
+| [7 — Assíncrono](hands-on/7/index.md) | Kafka no ar; `order` e outbox na mesma transação, com `POST /orders` idempotente; relay sem perder evento com o Kafka parado; um e-mail por pedido | Mensagem envenenada na fila de mensagens mortas (DLT, *dead-letter topic*); sala de espera com admissão por taxa |
+| [8 — Observabilidade](hands-on/8/index.md) | Agente OTel em todos os serviços; métricas, traces e logs no Grafana; um trace de ponta a ponta `POST /orders` → `notification`; dashboard e SLO provisionados | Exercício do alerta de queima rápida (parar o `db`) |
+| [9 — Resiliência](hands-on/9/index.md) | `payment`, `psp` e Toxiproxy; `POST /payments` idempotente; `pay` protegido; cascata sem proteção e efeito de cada padrão, em números | Game day com 3 experimentos ocultos e revisão sem culpados (*blameless*) |
+| [10 — Kubernetes](hands-on/10/index.md) | Cluster kind e `kubectl apply -k`; `curl` via Traefik; probes, limites e desligamento gracioso; HPA sobe e desce, com o log CSV (*comma-separated values*) | Experimento de rolling update (readiness + `preStop`) |
+| [11 — Entrega](hands-on/11/index.md) | CI com testes, orçamento de desempenho e imagem no GitHub Container Registry (GHCR); pull request (PR) com regressão bloqueado; Argo CD com autocorreção | Canary com Argo Rollouts; Trivy, lista de materiais de software (SBOM, *software bill of materials*) e atestação |
+| [12 — Assistente de IA](hands-on/12/index.md) | Ollama, `assistant` e pgvector, com `uv.lock`; ingestão de ≥ 300 eventos com hit@5 e MRR (*mean reciprocal rank*, posto recíproco médio); chat com citações e injeção barrada (`422`); `get_order_status` só responde ao próprio usuário | Streaming; métricas `assistant_*` no Grafana; parte D (modelo maior ou Claude, pago) |
+| [13 — IA na entrega](hands-on/13/index.md) | Scripts `.github/ai/`; `CONVENTIONS.md` com ≥ 5 regras; workflow de revisão com `permissions:` e um PR revisado com a tabela de custo; PR de injeção e `ai-eval`; conclusão manter, ajustar ou remover | **Pelo menos um de:** gerador de testes (score de mutação), agente de correção, release notes, veredito de canary. Além disso: canary ao vivo (5.4), um registro de decisão de arquitetura (ADR, *architecture decision record*) |
+| [14 — Pagamentos](hands-on/14/index.md) | Cobrança no sandbox do Stripe (autorizada, repetida, recusada); assinatura do webhook (forjado `400`, repetido `duplicate`); resposta perdida e reconciliação | Três frases sobre Pix com Mercado Pago |
+
+!!! question "Em aberto"
+
+    - **Quiz de cada lab**: opcional por enquanto, porque a nota já tem os três quizzes próprios; se valer como entrega, passa para a coluna "todos".
+    - **Lab 14**: exige uma conta no Stripe (o sandbox é grátis); pode ficar inteiro opcional, como um capítulo extra.
+    - **Game day do lab 9**: repete o marco M7 do projeto, por isso está como opcional no lab.

@@ -464,3 +464,31 @@ The order follows the [story of the course](#story): each class starts from the 
 5. **Every week**: one project step (see the [milestones](exercises/project/milestones/index.md)).
 
 </div>
+
+## Lab deliverables { #lab-deliverables }
+
+This semester the deliverables are built around the labs. The matrix says, for each lab, what **every** student hands in and what is **optional**. Every lab also hands in the `labN` tag in the repository and `results/labN.md` with the main measurement. The "everyone" column holds the code the next labs depend on, working, and the lab's central measurement. Optional means the experiment and its write-up, not the code: the labs are incremental and the files of an optional item enter the repository anyway (through the overlay or the catch-up zip), so skipping an optional item does not break the next lab.
+
+| Lab | Everyone | Optional |
+|-|-|-|
+| [0 — Baseline](hands-on/0/index.md) | `check-env.sh` prints `All set.`; `boxoffice` repository on GitHub; baseline table (1, 10 and 50 virtual users, VUs) | Little's Law check; `monolith` scenario in the playground |
+| [1 — Catalog](hands-on/1/index.md) | `catalog` starts with Flyway V1/V2; endpoints answer as described, including `400`/`404` as `problem+json`; `smoke.js` passes its thresholds | OpenAPI document at `/catalog/openapi` |
+| [2 — Under load](hands-on/2/index.md) | Scripts in the repository; two sweeps (pool 10 and 30) with knee and capacity; one paragraph "what is the bottleneck and what is the evidence" | Little's Law table; stress test report |
+| [3 — Replicas and edge](hands-on/3/index.md) | 3 replicas + Nginx; 3/3/3 distribution; sweeps with 1 and 3 replicas with scaling efficiency | Failure experiment (stop/pause); rate-limit table |
+| [4 — Auth and gateway](hands-on/4/index.md) | `auth` + `gateway` in the path; curl session with `201`, `200`, `401`, `403` and an admin update; `X-User-Id` spoofing test; hop cost table | Login capacity |
+| [5 — Cache](hands-on/5/index.md) | Redis + `EventCache`; `X-Cache` MISS → HIT; an update evicts the entry; a stopped Redis does not break `catalog`; three runs and capacity | Stampede table; Redis stats |
+| [6 — Data at scale](hands-on/6/index.md) | `inventory` behind the gateway; flash sale with the 3 strategies and the audit (`naive` with double bookings, the others with 0); `EXPLAIN ANALYZE` before and after the index | Replica and read-your-writes; PgBouncer; failover and split brain |
+| [7 — Async](hands-on/7/index.md) | Kafka up; `order` and outbox in one transaction, with an idempotent `POST /orders`; relay loses no event while Kafka is down; one e-mail per order | Poison message in the dead-letter topic (DLT); waiting room admitting at a rate |
+| [8 — Observability](hands-on/8/index.md) | OTel agent on every service; metrics, traces and logs in Grafana; one end-to-end trace `POST /orders` → `notification`; dashboard and SLO provisioned | Fast-burn alert drill (stop `db`) |
+| [9 — Resilience](hands-on/9/index.md) | `payment`, `psp` and Toxiproxy; idempotent `POST /payments`; protected `pay`; the cascade without protection and each pattern's effect, in numbers | Game day with 3 hidden experiments and a blameless review |
+| [10 — Kubernetes](hands-on/10/index.md) | kind cluster and `kubectl apply -k`; `curl` through Traefik; probes, limits and graceful shutdown; the HPA scales up and down, with the comma-separated values (CSV) log | Rolling-update experiment (readiness + `preStop`) |
+| [11 — Delivery](hands-on/11/index.md) | CI with tests, performance budget and an image on the GitHub Container Registry (GHCR); regression pull request (PR) blocked; Argo CD with self-healing | Canary with Argo Rollouts; Trivy, software bill of materials (SBOM) and attestation |
+| [12 — AI assistant](hands-on/12/index.md) | Ollama, `assistant` and pgvector, with `uv.lock`; ingestion of ≥ 300 events with hit@5 and mean reciprocal rank (MRR); chat with citations and the injection blocked (`422`); `get_order_status` answers only its own user | Streaming; `assistant_*` metrics in Grafana; part D (larger model or Claude, paid) |
+| [13 — AI in delivery](hands-on/13/index.md) | `.github/ai/` scripts; `CONVENTIONS.md` with ≥ 5 rules; review workflow with `permissions:` and one reviewed PR with the cost table; injection PR and `ai-eval`; keep, tune or remove conclusion | **At least one of:** test generator (mutation score), fix agent, release notes, canary verdict. Also: live canary (5.4), an architecture decision record (ADR) |
+| [14 — Payments](hands-on/14/index.md) | Charge in the Stripe sandbox (authorized, repeated, declined); webhook signature (forged `400`, replayed `duplicate`); the lost answer and reconciliation | Three sentences on Pix with Mercado Pago |
+
+!!! question "Still open"
+
+    - **Each lab's quiz**: optional for now, because the grade already has its own three quizzes; if it counts as a deliverable, it moves to the "everyone" column.
+    - **Lab 14**: needs a Stripe account (the sandbox is free); it may be optional as a whole, as an extra chapter.
+    - **Lab 9's game day**: repeats the project's M7 milestone, so it is optional in the lab.
