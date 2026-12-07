@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 1000" role="img" aria-label="2027.1">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4256"/>
+      <stop offset="1" stop-color="#1f2433"/>
+    </linearGradient>
+    <pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="40" cy="40" r="3" fill="#ffffff" fill-opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="1720" height="1000" fill="url(#g)"/>
+  <rect width="1720" height="1000" fill="url(#p)"/>
+  <text x="860" y="560" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="260" font-weight="700" fill="#ffffff" fill-opacity=".92" letter-spacing="6">2027.1</text>
+</svg>

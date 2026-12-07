@@ -3,7 +3,7 @@
 
 <div class="grid cards" markdown>
 
--   __[![](./2027.1/2026.2.jpg){ .rounded-corners .width-full}](./2027.1/)__
+-   __[![](./2027.1/2027.1.svg){ .rounded-corners .width-full}](./2027.1/)__
 
     ---
 
